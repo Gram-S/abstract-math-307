@@ -23,11 +23,11 @@ Thus, $pq = a/b \iff pb = aq$. $\blacksquare$
 
 Let $S = \set{(p,q) : p \in \mathbb{Z}, q \in (\mathbb{Z} \setminus \set{0})}$. Define $(a, b), (c, d), (e, f)$ to be arbitrary elements of $S$. Then, consider the following parts for our definition of an equivalence relation. 
 
-*(Reflexive).* Consider $(a, b)$. We know $a/b = a/b$, so $a/b \sim a/b$. Then, since $(a, b)$ is arbitrary, for all $(a, b)$, then $(a, b)R(a, b)$. Thus, the definition of a reflexive relation tells us $\sim$ is reflexive. 
+*(Reflexive).* Consider $(a, b)$. We know $a/b = a/b$, so $(a,b) \sim (a,b)$. Then, since $(a, b)$ is arbitrary, for all $(a, b)$, then $(a, b)R(a, b)$. Thus, the definition of a reflexive relation tells us $\sim$ is reflexive. 
 
-*(Symmetric).* Let $(a, b) \sim (c, d)$. We know if $a/b = c/d$, then $c/d = a/b$. So, $c/d \sim a/b$  Thus, since $(a,b), (c,d)$ are arbitrary, for all $(a,b), (c,d)$, then $(a, b) \sim (c, d) \implies c/d \sim a/b$. Thus, the definition of a symmetric relation tells us $R$ is symmetric.
+*(Symmetric).* Let $(a, b) \sim (c, d)$. We know if $a/b = c/d$, then $c/d = a/b$. So, $(c,d) \sim (a,b)$  Thus, since $(a,b), (c,d)$ are arbitrary, for all $(a,b), (c,d)$, then $(a, b) \sim (c, d) \implies (c,d) \sim (a,b)$. Thus, the definition of a symmetric relation tells us $R$ is symmetric.
 
-*(Transitive).* Let $(a, b) \sim (c, d)$ and $(c, d) \sim (e, f)$. We know if $a/b = c/d$ and $c/d = e/f$, then $a/b = e/f$. So, $a/b \sim e/f$. Thus, since $(a,b), (c,d), (e,f)$ are arbitrary, for all $(a,b), (c,d), (e,f)$, then $(a, b) \sim (c, d)$ and $(c, d) \sim (e, f) \implies a/b \sim e/f$. Thus, the definition of a transitive relation tells us $\sim$ is transitive. 
+*(Transitive).* Let $(a, b) \sim (c, d)$ and $(c, d) \sim (e, f)$. We know if $a/b = c/d$ and $c/d = e/f$, then $a/b = e/f$. So, $a/b \sim e/f$. Thus, since $(a,b), (c,d), (e,f)$ are arbitrary, for all $(a,b), (c,d), (e,f)$, then $(a, b) \sim (c, d)$ and $(c, d) \sim (e, f) \implies (a,b) \sim (e,f)$. Thus, the definition of a transitive relation tells us $\sim$ is transitive. 
 
 Thus, $\sim$ is reflexive, symmetric, and transitive. So, by the definition of an equivalence relation, $\sim$ is an equivalence relation on $S$. $\blacksquare$
 
