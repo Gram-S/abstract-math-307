@@ -75,7 +75,7 @@ Fix an equivalence relation $R$ on a set $S$.
 
 *Proof.*
 
-Assume $x\in[y]$. By Definition 7.11, $yRx$. Since $R$ is symmetric, $xRy$. We first show $[x]\subseteq[y]$. Let $z\in[x]$ be arbitrary. \textit{Definition 7.11} implies $xRz$. Since $yRx\text{ and }xRz$, transitivity implies $yRz$. Thus, $z\in[y]$. Therefore, $[y]\subseteq[x]$. We now show $[y]\subseteq[x]$. Let $z\in[y]$ be arbitrary. Then $yRz$. Since $xRy\text{ and }yRz$, transitivity implies $xRz$. Thus, $z\in[x]$. Therefore, $[y]\subseteq[x]$. By \textit{Definition 5.19}, $[x]=[y]$. Therefore, if $x\in[y]$, then $[x]=[y]$. %Thought process: Membership is an equivalence class gives us a relation between the two class representatives. Symmetry and transitivity then let us transfer membership from one class to the other. $\blacksquare$
+Assume $x\in[y]$. By Definition 7.11, $yRx$. Since $R$ is symmetric, $xRy$. We first show $[x]\subseteq[y]$. Let $z\in[x]$ be arbitrary. Now Definition 7.11 implies $xRz$. Since $yRx\text{ and }xRz$, transitivity implies $yRz$. Thus, $z\in[y]$. Therefore, $[y]\subseteq[x]$. We now show $[y]\subseteq[x]$. Let $z\in[y]$ be arbitrary. Then $yRz$. Since $xRy\text{ and }yRz$, transitivity implies $xRz$. Thus, $z\in[x]$. Therefore, $[y]\subseteq[x]$. By \textit{Definition 5.19}, $[x]=[y]$. Therefore, if $x\in[y]$, then $[x]=[y]$. Symmetry and transitivity then let us transfer membership from one class to the other. $\blacksquare$
 
 2. If $x \notin [y]$ then $[x] \cap [y] = \emptyset$. 
 
