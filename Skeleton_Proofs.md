@@ -134,6 +134,114 @@ Therefore, for all $x \in S$, then $P(x)$ is true. $\blacksquare$
 
 
 
+## Proof of $(\forall x \in U)(\exists y \in \hat{U})P(x,y)$
+
+For some statement $P(x,y)$ and universe $U$.
+
+*Proof.* Let $x \in U$ be arbitrary. 
+
+Consider $y = FOO$. 
+
+[*Explain why $y \in \hat{U}$*].
+
+[*Show $P(x,y)$ is true*].
+
+Since $x$ was arbitrary, $P(x, y)$ is true for all $x$ and $y = FOO$.
+
+Therefore, for all $x \in U$, there exists $y \in \hat{U}$ such that $P(x,y)$. $\blacksquare$
+
+<div style="height: 5em"></div>
+
+
+
+# Induction
+
+## Proof of for all $n \in \mathbb{N}, P(n)$ by Induction.
+
+For some statement $P$.
+
+*Proof.* We proceed by general induction.
+
+*(Base case).* [*Show $P(1)$ is true.*] 
+
+Thus, $P(1)$ is true.
+
+<div style="height: 2em"></div>
+
+*(Inductive Case).* Assume that $P(n)$ is true for some arbitrary $n \in \mathbb{N}$. 
+
+[*Show that $P(n+1)$ is true*].
+
+Thus, whenever $P(n)$ is true, then $P(n+1)$ is true.
+
+<div style="height: 2em"></div>
+
+Therefore, by the PMI, $P(n)$ is true for all $n \in \mathbb{N}$. $\blacksquare$
+
+<div style="height: 5em"></div>
+
+
+
+## Proof of $(\forall n \in \mathbb{Z} : n \geq a)P(n)$ by General Induction
+
+For some statement $P$.
+
+*Proof.* We proceed by induction. 
+
+*(Base case).* [*Show $P(a)$ is true*].
+
+Thus, $P(a)$ is true.
+
+<div style="height: 2em"></div>
+
+*(Inductive case).* Let $n \geq a$ for integers $n, a$. 
+
+Assume $P(n)$ is true. 
+
+[*Show $P(n+1)$ is true*].
+
+Thus, whenever $P(n)$ is true, then $P(n+1)$ is true.
+
+<div style="height: 2em"></div>
+
+Therefore, by the GPMI, then $P(n)$ is true for all integers $n \geq a$. $\blacksquare$
+
+<div style="height: 5em"></div>
+
+
+
+## Proof of $(\forall n \in \mathbb{Z} : n \geq a)P(n)$ by Complete Induction
+
+For some statement $P$ and integer $a$.
+
+*Proof.* Let $P$ be the statement "[*Problem*]."
+
+*(Base case).* We show $P$ is true for the set of values $\set{a, a+1, ..., a'}$.
+
+$(P(i)).$ [*Show $P(i)$ is true*].
+
+[*Repeat the above line for all $i \in \set{a, a+1, ..., a'}$, where a' is the largest value not covered in the inductive case*].
+
+So $P$ is true for values $0, 1, ...$. 
+
+<div style="height: 2em"></div>
+
+*(Inductive case).* Let $k \geq a'$ and $k \geq j \geq a$. 
+
+Assume $P(j)$ is true.
+
+[*Show that $P(k+1)$ is true*].
+
+Thus, whenever $P(j)$ is true for all $j$, then $P(k+1)$ is true. 
+
+<div style="height: 2em"></div>
+
+Therefore, by the PCMI, then $P(n)$ is true for all integers $n \geq a$. $\blacksquare$
+
+<div style="height: 5em"></div>
+
+
+
 # Sets
 
 ## Proof of Subset
@@ -175,11 +283,6 @@ Since $x \in B$ was arbitrary, we conclude that $B \subseteq A$.
 Now, because $A \subseteq B$ and $B \subseteq A$, the definition of set equality implies $A = B$. $\blacksquare$
 
 <div style="height: 5em"></div>
-
-
-## Union-Intersect-SetDiff ETC
-
-TODO
 
 
 
@@ -288,7 +391,3 @@ Thus, since $x,y,z$ are arbitrary, for all $x, y, z$, then $xRy$ and $yRz \impli
 <div style="height: 2em"></div>
 
 Therefore, $R$ is reflexive, symmetric, antisymmetric, and transitive. So, by the definition of an equivalence relation, $R$ is an equivalence relation on $S$. $\blacksquare$
-
-## Proof R is NOT reflexive 
-
-TODO
