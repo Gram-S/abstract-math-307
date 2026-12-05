@@ -2,18 +2,21 @@ Grant Smith, Lexi Gladeau
 
 # Exercises 7.20
 
-Example of $2 + 11$ mod $n = 12$ and $7 + 30$ mod $n = 31$.
+Example of $2 + 11$ mod $n = 12$ and $7 + 30$ mod $n = 31$. The reasoning is because there is no number bigger than $12$ or $31$ in their respective universes.
+
+<div style="page-break-after: always;"></div>
+
 
 
 # Exercises 7.21
 
-1. Real numbers $pq$ and $a/b$ are equal if and only if, $pb=aq$.
+1. Real numbers $p/q$ and $a/b$ are equal if and only if, $pb=aq$.
 
-*Proof.* 
+*Proof.* By the definition of real numbers, let $p,q,a,b \in \mathbb{R}$ and $q,b \not= 0$.
 
-$(\implies)$ Assume $pq$ and $a/b$ are equal. So $p/q = a/b$. Then, multiplying this equation by $qb$ results in $pb = aq$.
+$(\implies)$ Assume $p/q$ and $a/b$ are equal. So $p/q = a/b$. Then, multiplying this equation by $qb$ results in $pb = aq$.
 
-$(\impliedby)$ Assume $pb=aq$. Then, dividing this equation by $qb$ results in $pq = a/b$. Thus, $p/q$ and $a/b$ are equal.
+$(\impliedby)$ Assume $pb=aq$. Then, dividing this equation by $qb$ results in $p/q = a/b$. Thus, $p/q$ and $a/b$ are equal.
 
 Thus, $pq = a/b \iff pb = aq$. $\blacksquare$
 
@@ -21,19 +24,21 @@ Thus, $pq = a/b \iff pb = aq$. $\blacksquare$
 
 *Proof.*
 
-Let $S = \set{(p,q) : p \in \mathbb{Z}, q \in (\mathbb{Z} \setminus \set{0})}$. Define $(a, b), (c, d), (e, f)$ to be arbitrary elements of $S$. Then, consider the following parts for our definition of an equivalence relation. 
+Let $S = \set{(p,q) : p \in \mathbb{Z}, q \in (\mathbb{Z} \setminus \set{0})}$. Define the pairs of integers $(a, b), (c, d), (e, f)$ to be arbitrary elements of $S$. Then, consider the following parts of our definition of an equivalence relation. 
 
-*(Reflexive).* Consider $(a, b)$. We know $a/b = a/b$, so $(a,b) \sim (a,b)$. Then, since $(a, b)$ is arbitrary, for all $(a, b)$, then $(a, b)R(a, b)$. Thus, the definition of a reflexive relation tells us $\sim$ is reflexive. 
+*(Reflexive).* Consider $(a, b)$. We know $a/b = a/b$, so $(a,b) \sim (a,b)$. Then, since $(a, b)$ is arbitrary, for all $(a, b) \in S$, then $(a, b) \sim (a, b)$. Thus, the definition of a reflexive relation tells us $\sim$ is reflexive. 
 
-*(Symmetric).* Let $(a, b) \sim (c, d)$. We know if $a/b = c/d$, then $c/d = a/b$. So, $(c,d) \sim (a,b)$  Thus, since $(a,b), (c,d)$ are arbitrary, for all $(a,b), (c,d)$, then $(a, b) \sim (c, d) \implies (c,d) \sim (a,b)$. Thus, the definition of a symmetric relation tells us $R$ is symmetric.
+*(Symmetric).* Assume $(a, b) \sim (c, d)$. We know if $a/b = c/d$, then $c/d = a/b$. So, $(c,d) \sim (a,b)$  Thus, since $(a,b), (c,d)$ are arbitrary, for all $(a,b), (c,d)$, then $(a, b) \sim (c, d) \implies (c,d) \sim (a,b)$. Thus, the definition of a symmetric relation tells us $\sim$ is symmetric.
 
-*(Transitive).* Let $(a, b) \sim (c, d)$ and $(c, d) \sim (e, f)$. We know if $a/b = c/d$ and $c/d = e/f$, then $a/b = e/f$. So, $a/b \sim e/f$. Thus, since $(a,b), (c,d), (e,f)$ are arbitrary, for all $(a,b), (c,d), (e,f)$, then $(a, b) \sim (c, d)$ and $(c, d) \sim (e, f) \implies (a,b) \sim (e,f)$. Thus, the definition of a transitive relation tells us $\sim$ is transitive. 
+*(Transitive).* Assume $(a, b) \sim (c, d)$ and $(c, d) \sim (e, f)$. We know if $a/b = c/d$ and $c/d = e/f$, then $a/b = e/f$. So, $a/b \sim e/f$. Thus, since $(a,b), (c,d), (e,f)$ are arbitrary, for all $(a,b), (c,d), (e,f)$, then $(a, b) \sim (c, d)$ and $(c, d) \sim (e, f) \implies (a,b) \sim (e,f)$. Thus, the definition of a transitive relation tells us $\sim$ is transitive. 
 
 Thus, $\sim$ is reflexive, symmetric, and transitive. So, by the definition of an equivalence relation, $\sim$ is an equivalence relation on $S$. $\blacksquare$
 
 3. If $p/q = a/b$ and $r/s = c/d$ then $p/q + r/s = a/b + c/d$ and $pr/qs = ac/bd$.
 
 *Proof.* Assume $p/q = a/b$ and $r/s = c/d$. Then, multiplying each side by $r/s$ results in $pr/qs = a/b \cdot r/s$. Using $r/s = c/d$, then $pr/qs = ac/bd$. Thus, $p/q = a/b$ and $r/s = c/d \implies pr/qs = ac/bd$. We then can show $p/q + r/s = a/b + c/d$ by adding $r/s$ to each side instead. Therefore, $p/q = a/b$ and $r/s = c/d \implies pr/qs = ac/bd$ and $p/q + r/s = a/b + c/d$. $\blacksquare$
+
+<div style="page-break-after: always;"></div>
 
 
 
