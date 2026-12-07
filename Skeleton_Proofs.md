@@ -6,7 +6,7 @@ Given statements $A, B$, prove "if $A$, then $B$."
 
 *Proof.* Assume $A$. 
 
-[*Show B is true*]
+[<i>Show B is true</i>]
 
 Thus, $B$. Therefore, $A \implies B$. $\blacksquare$
 
@@ -20,7 +20,7 @@ Given statements $A, B$, prove "if $A$, then $B$."
 
 *Proof.* We proceed by contrapositive, so assume $\lnot B$.
 
-[*Show $\lnot A$ is true*]
+[<i>Show $\lnot A$ is true</i>]
 
 Thus, $\lnot B \implies \lnot A$. Therefore, by Theorem $3.34$, then $A \implies B$ is true.
 
@@ -36,7 +36,7 @@ Given statements $A, B$, prove "$A \iff B$".
 
 ($\implies$). Assume $A$. 
 
-[*Show B is true*]
+[<i>Show $B$ is true</i>]
 
 Thus, $B$. Therefore, $A \implies B$. 
 
@@ -44,7 +44,7 @@ Thus, $B$. Therefore, $A \implies B$.
 
 ($\impliedby$). Assume $B$.
 
-[*Show A is true*]
+[<i>Show $A$ is true</i>]
 
 Thus, $A$ is true. Therefore, $B \implies A$. 
 
@@ -64,7 +64,7 @@ Prove a statement $A$ is true.
 
 *Proof.* We use proof by contradiction, so assume $\lnot A$.
 
-[*Show an impossible statement or contradiction to a previous assumption*]
+[<i>Show an impossible statement or contradiction to a previous assumption</i>]
 
 Thus, assuming $\lnot A$ leads to a contradiction. Therefore, $A$ is true. $\blacksquare$
 
@@ -78,9 +78,9 @@ For some set $S$ and statement $P$, prove there exists $x \in S$ such that $P(x)
 
 *Proof.* Consider $FOO$ (for some fixed value FOO). 
 
-[*Show $FOO \in S$*].
+[<i>Show $FOO \in S$</i>].
 
-[*Show $P(FOO)$ is true*]
+[<i>Show $P(FOO)$ is true</i>]
 
 Thus, there exists an $x \in S$ such that $P(x)$ is true. $\blacksquare$
 
@@ -94,7 +94,7 @@ For some set $S$ and statement $P$, prove there exists $x \in S$ such that $P(x)
 
 *Proof.* We use proof by contradiction, so assume for all $x \in S$, then $\lnot P(x)$ is true.
 
-[*Show an impossible statement or contradiction to a previous assumption*]
+[<i>Show an impossible statement or contradiction to a previous assumption</i>]
 
 Thus, assuming for all $x \in S$, then $\lnot P(x)$ is true leads to a contradiction. 
 
@@ -110,7 +110,7 @@ For some set $S$ and statement $P$, prove for all $x \in S$, then $P(x)$ is true
 
 *Proof.* Let $x$ in $S$ be arbitrary. 
 
-[*Show $P(x)$ is true*].
+[<i>Show $P(x)$ is true</i>].
 
 Since $x$ was arbitrary, for all $x \in S$, then $P(x)$ is true. $\blacksquare$
 
@@ -124,7 +124,7 @@ For some set $S$ and statement $P$, prove for all $x \in S$, then $P(x)$ is true
 
 *Proof.* We use proof by contradiction, so assume there exists $x \in S$ such that $\lnot P(x)$ is true.
 
-[*Show an impossible statement or contradiction to a previous assumption*]
+[<i>Show an impossible statement or contradiction to a previous assumption</i>].
 
 Thus, assuming there exists $x \in S$ such that $\lnot P(x)$ is true leads to a contradiction. 
 
@@ -142,9 +142,9 @@ For some statement $P(x,y)$ and universe $U$.
 
 Consider $y = FOO$. 
 
-[*Explain why $y \in \hat{U}$*].
+[<i>Explain why $y \in \hat{U}$</i>].
 
-[*Show $P(x,y)$ is true*].
+[<i>Show $P(x,y)$ is true</i>].
 
 Since $x$ was arbitrary, $P(x, y)$ is true for all $x$ and $y = FOO$.
 
@@ -162,7 +162,7 @@ For some statement $P$.
 
 *Proof.* We proceed by general induction.
 
-*(Base case).* [*Show $P(1)$ is true.*] 
+*(Base case).* [<i>Show $P(1)$ is true.</i>] 
 
 Thus, $P(1)$ is true.
 
@@ -170,7 +170,7 @@ Thus, $P(1)$ is true.
 
 *(Inductive Case).* Assume that $P(n)$ is true for some arbitrary $n \in \mathbb{N}$. 
 
-[*Show that $P(n+1)$ is true*].
+[<i>Show that $P(n+1)$ is true</i>].
 
 Thus, whenever $P(n)$ is true, then $P(n+1)$ is true.
 
@@ -188,7 +188,7 @@ For some statement $P$.
 
 *Proof.* We proceed by induction. 
 
-*(Base case).* [*Show $P(a)$ is true*].
+*(Base case).* [<i>Show $P(a)$ is true</i>].
 
 Thus, $P(a)$ is true.
 
@@ -198,7 +198,7 @@ Thus, $P(a)$ is true.
 
 Assume $P(n)$ is true. 
 
-[*Show $P(n+1)$ is true*].
+[<i>Show $P(n+1)$ is true</i>].
 
 Thus, whenever $P(n)$ is true, then $P(n+1)$ is true.
 
@@ -218,9 +218,9 @@ For some statement $P$ and integer $a$.
 
 *(Base case).* We show $P$ is true for the set of values $\set{a, a+1, ..., a'}$.
 
-$(P(i)).$ [*Show $P(i)$ is true*].
+$(P(i)).$ [<i>Show $P(i)$ is true</i>].
 
-[*Repeat the above line for all $i \in \set{a, a+1, ..., a'}$, where a' is the largest value not covered in the inductive case*].
+[<i>Repeat the above line for all $i \in \set{a, a+1, ..., a'}$, where a' is the largest value not covered in the inductive case</i>].
 
 So $P$ is true for values $0, 1, ...$. 
 
@@ -230,7 +230,7 @@ So $P$ is true for values $0, 1, ...$.
 
 Assume $P(j)$ is true.
 
-[*Show that $P(k+1)$ is true*].
+[<i>Show that $P(k+1)$ is true</i>].
 
 Thus, whenever $P(j)$ is true for all $j$, then $P(k+1)$ is true. 
 
@@ -250,7 +250,7 @@ For sets $A$ and $B$, prove $A \subseteq B$.
 
 *Proof.* Let $x$ be an arbitrary [*element*] in $A$.
 
-[*Show that $x \in B$*].
+[<i>Show that $x \in B$</i>].
 
 Since $x \in A$ was arbitrary, we conclude that $A \subseteq B$. $\blacksquare$
 
@@ -266,7 +266,7 @@ For sets $A$ and $B$, prove $A = B$.
 
 $(A \subseteq B)$. Let $x$ be an arbitrary [*element*] in $A$.
 
-[*Show that $x \in B$*].
+[<i>Show that $x \in B$</i>].
 
 Since $x \in A$ was arbitrary, we conclude that $A \subseteq B$.
 
@@ -274,7 +274,7 @@ Since $x \in A$ was arbitrary, we conclude that $A \subseteq B$.
 
 $(B \subseteq A)$. Let $x$ be an arbitrary [*element*] in $B$.
 
-[*Show that $x \in A$*].
+[<i>Show that $x \in A$</i>].
 
 Since $x \in B$ was arbitrary, we conclude that $B \subseteq A$.
 
