@@ -88,7 +88,7 @@ Thus, there exists an $x \in S$ such that $P(x)$ is true. $\blacksquare$
 
 
 
-## Proof of existence by contradiction
+## Proof of existence by Contradiction
 
 For some set $S$ and statement $P$, prove there exists $x \in S$ such that $P(x)$ is true.
 
@@ -98,7 +98,7 @@ For some set $S$ and statement $P$, prove there exists $x \in S$ such that $P(x)
 
 Thus, assuming for all $x \in S$, then $\lnot P(x)$ is true leads to a contradiction. 
 
-Therefore, there exists $x \in S$ such that $P(x)$ is true. 
+Therefore, there exists $x \in S$ such that $P(x)$ is true. $\blacksquare$
 
 <div style="height: 5em"></div>
 
@@ -335,7 +335,7 @@ Assume $xRy$ and $yRx$.
 
 Thus, since $x, y$ are arbitrary, for all $x, y$, then $xRy$ and $yRx \implies x = y$. 
 
-Therefore, the definition of an antisymmetric relation tells us $R$ is antisymmetric.
+Therefore, the definition of an antisymmetric relation tells us $R$ is antisymmetric. $\blacksquare$
 
 <div style="height: 5em"></div>
 
